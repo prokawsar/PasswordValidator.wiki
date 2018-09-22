@@ -1,11 +1,11 @@
 Welcome to the PasswordValidator-Package wiki!
 
-## Usecase
+## Use case
 Validate the password on Laravel such as
 
-* Is there atleast a Uppercase letter
-* Is there atleast a Lowercase letter
-* Is there atleast a Digit
+* Is there at least an Uppercase letter
+* Is there at least a Lowercase letter
+* Is there at least a Digit
 
 ## Installation
 Assume you have all dependency
@@ -17,4 +17,6 @@ run this command `composer require prokawsar/password-validator`
 So you have to add  `  prokawsar\PasswordValidator\PasswordValidatorServiceProvider::class
 ` in `config/app.php` file in provider section
 
+## Usage
 
+WiKi Continue .. . .
